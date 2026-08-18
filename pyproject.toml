@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langchain-chroma-rag"
+version = "0.1.0"
+description = "RAG document Q&A with LangChain + Chroma — the framework-stack comparison build of secure-rag (same corpus, same local-models constraint)."
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=1.0",
+    "langchain-classic>=1.0",
+    "langchain-community>=0.3",
+    "langchain-chroma>=1.0",
+    "langchain-ollama>=1.0",
+    "langchain-text-splitters>=1.0",
+    "chromadb>=1.0",
+    "ollama>=0.3",
+    "pypdf>=4.0",
+    "rank-bm25>=0.2",
+    "typer>=0.12",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-mock>=3.0",
+    "mypy>=1.0",
+    "flake8>=7.0",
+]
+
+[project.scripts]
+lcrag = "lcrag.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["lcrag*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+ignore_missing_imports = true
+python_version = "3.11"
