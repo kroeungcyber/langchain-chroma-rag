@@ -1,5 +1,7 @@
 # lcrag — RAG document Q&A with LangChain + Chroma
 
+[![CI](https://github.com/kroeungcyber/langchain-chroma-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/kroeungcyber/langchain-chroma-rag/actions/workflows/ci.yml)
+
 The **framework-stack comparison build** of
 [secure-rag](https://github.com/kroeungcyber/secure-rag): same corpus (UN/FAO
 policy PDFs), same local-models constraint (nothing leaves the machine), same
